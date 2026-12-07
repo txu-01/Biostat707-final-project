@@ -20,6 +20,8 @@
 
 ## Slide 3 — Main results and error tradeoffs
 
+Presenter: Wenqing Zhao
+
 - Compare all models using `results/final_nested/figures/primary_auroc.png`.
 - RBF SVM had the highest mean pooled-repeat AUROC (0.9943), followed closely by ridge logistic regression (0.9936).
 - The paired RBF-minus-ridge AUROC difference averaged approximately +0.0007, with a repeat range from -0.0003 to +0.0014. RBF did not outperform ridge in every repeat.

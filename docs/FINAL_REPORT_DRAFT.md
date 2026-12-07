@@ -18,6 +18,8 @@ We evaluated a constant-probability baseline, unpenalized logistic regression, E
 
 In response to preliminary feedback, the primary comparison used all 569 records in 10 repeats of stratified five-fold outer cross-validation. Hyperparameters were selected separately inside each outer-training set using stratified five-fold inner CV and mean inner-fold AUROC. Each outer validation record was therefore predicted by a model that had not trained or tuned on that record. The same outer folds were used for every model.
 
+Wenqing Zhao independently developed and evaluated the decision tree model. However, to ensure a consistent comparison across models, the results reported here are based on the group's unified evaluation.
+
 Within each outer-training set, we generated inner out-of-fold probabilities and selected the highest threshold achieving at least 95% training sensitivity. That threshold was then applied unchanged to the corresponding outer validation fold. Repeat-level metrics pooled the five outer validation folds, so every record contributed once per repeat.
 
 ### Primary results
@@ -79,3 +81,5 @@ PYTHONPATH=src python3 -m unittest discover -s tests -v
 
 - [Tianyi Lu — AI use disclosure](Tianyi_Lu_AI_Use.md)
 - [Tianyi Lu — individual contribution statement](Tianyi_Lu_Contribution.md)
+- [Wenqing Zhao — AI use disclosure](WENQING_AI_USE.md)
+- [Wenqing Zhao — individual contribution statement](WENQING_CONTRIBUTION.md)
