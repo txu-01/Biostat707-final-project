@@ -209,6 +209,10 @@ I used Codex to run model checks, verify the team's saved logistic predictions a
 
 **Personal assessment of benefits and limitations, and effects on workload and understanding:**
 
+One major advantage of AI was that it reduced my workload by improving the efficiency of coding, debugging, visualization, and result verification. It also helped me better understand statistical concepts such as regularization, model calibration, and coefficient stability.
+
+However, AI-generated code can be difficult to debug, and its explanations may sound convincing even when they are incomplete or incorrect. I still needed to spend time reviewing the code, checking the results against the original outputs, and understanding the statistical reasoning behind the analysis. Overall, AI reduced my workload and supported my learning, but it could not replace independent statistical thinking and critical evaluation.
+
 &nbsp;
 
 Source: [Haiyi contribution and AI-use facts](HAIYI_XIONG_CONTRIBUTION.md).
