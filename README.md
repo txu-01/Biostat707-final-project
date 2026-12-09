@@ -4,6 +4,8 @@
 
 This project compares linear, tree-based, and support-vector classifiers for distinguishing malignant from benign breast masses in the Wisconsin Diagnostic Breast Cancer dataset. The analysis focuses on discrimination, calibration, and the false-negative/false-positive tradeoff. It is an educational model comparison, not a clinical diagnostic tool.
 
+Read the [final project report](docs/FINAL_REPORT.md).
+
 ## Final validation design
 
 The final analysis follows the instructor's preliminary feedback:
@@ -39,7 +41,7 @@ The unpenalized logistic fit showed separation-like behavior, so it is reported 
 
 RBF SVM had the highest mean outer-CV AUROC (0.9943), followed closely by ridge logistic regression (0.9936). The paired RBF-minus-ridge difference averaged only +0.0007 and ranged from -0.0003 to +0.0014 across repeats, so the results do not support a strong superiority claim.
 
-The complete write-up is in [docs/FINAL_REPORT_DRAFT.md](docs/FINAL_REPORT_DRAFT.md), and all submitted result files are under [results/final_nested](results/final_nested).
+The submitted result files are under [results/final_nested](results/final_nested).
 
 ## Data
 
@@ -70,7 +72,8 @@ The record ID is used only to align predictions and is never used as a predictor
 |   |-- build_final_outputs.py       # Final figures and document drafts
 |   `-- yan/run.py                   # Standalone RF audit/report entry
 |-- docs/
-|   |-- FINAL_REPORT_DRAFT.md
+|   |-- FINAL_REPORT.md
+|   |-- figures/                     # Figures for the final report
 |   |-- PRESENTATION_OUTLINE.md
 |   |-- AI_USE_REFLECTION_TEMPLATE.md
 |   |-- data_and_cohort.md

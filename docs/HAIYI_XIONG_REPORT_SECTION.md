@@ -28,7 +28,7 @@ The observed malignancy prevalence was 37.26%. Mean predicted probabilities were
 
 ## Convergence and probability stability
 
-The selected inner models and outer refits recorded zero solver convergence warnings. Yet 99.46% of unpenalized validation probabilities were within 10⁻⁶ of zero or one, compared with 11.00% for ridge and 6.59% for Elastic Net. The near-boundary probabilities, large standardized coefficients documented by the team, and poor log loss are consistent with separation or near separation. The unpenalized fit is retained as an unstable comparator. [Team report](FINAL_REPORT_DRAFT.md) · [Unpenalized fold diagnostics](../results/final_nested/outer_fold_metrics_Logistic_Regression.csv)
+The selected inner models and outer refits recorded zero solver convergence warnings. Yet 99.46% of unpenalized validation probabilities were within 10⁻⁶ of zero or one, compared with 11.00% for ridge and 6.59% for Elastic Net. The near-boundary probabilities, large standardized coefficients documented by the team, and poor log loss are consistent with separation or near separation. The unpenalized fit is retained as an unstable comparator. [Team report](FINAL_REPORT.md) · [Unpenalized fold diagnostics](../results/final_nested/outer_fold_metrics_Logistic_Regression.csv)
 
 ## Coefficient direction and stability
 

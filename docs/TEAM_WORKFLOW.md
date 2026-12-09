@@ -31,7 +31,7 @@ Each person must also supply their own contribution statement and AI-use reflect
 
 ## Files to use for the final submission
 
-- `docs/FINAL_REPORT_DRAFT.md`
+- [Final project report](FINAL_REPORT.md)
 - `docs/PRESENTATION_OUTLINE.md`
 - `results/final_nested/model_summary.csv`
 - `results/final_nested/repeat_metrics.csv`
