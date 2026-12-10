@@ -185,7 +185,7 @@ The RBF SVM performed well, and ridge logistic regression came close with a simp
 
 ## AI use and individual assessments
 
-Team members used AI for tasks including code, debugging, method explanations, analysis checks, figures, and writing. We also used Codex to combine the member sections and edit the final report. The personal statements below come from the individual members' existing disclosures.
+Team members used AI for tasks including code, debugging, method explanations, analysis checks, figures, and writing. We also used Codex to combine the member sections and edit and draft the final report. Team members reviewed the results and revised the report based on their understanding. The personal statements below come from the individual members' existing disclosures.
 
 ### Tianyi Lu
 
